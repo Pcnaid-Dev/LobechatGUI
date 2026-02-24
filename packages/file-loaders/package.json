@@ -21,7 +21,7 @@
   "sideEffects": false,
   "main": "./src/index.ts",
   "dependencies": {
-    "@langchain/community": "^0.3.41",
+    "@langchain/community": "^1.1.18",
     "@langchain/core": "^0.3.45",
     "@xmldom/xmldom": "^0.9.8",
     "concat-stream": "^2.0.0",
